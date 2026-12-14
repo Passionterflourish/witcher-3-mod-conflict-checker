@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://passionterflourish.github.io/witcher-3-mod-conflict-checker/sitemap.xml

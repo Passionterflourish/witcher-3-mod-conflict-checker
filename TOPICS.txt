@@ -1,0 +1,15 @@
+witcher-3
+witcher-3-windows
+witcher-3-offline
+witcher-3-tool
+witcher-3-stutter-fix
+witcher-3-crash-fix
+witcher-3-troubleshooting
+witcher-3-mod-conflict-checker
+witcher-3-mod-conflict-checker-windows
+witcher-3-scan-mod-folders
+witcher-3-detect-conflicts
+witcher-3-generate-reports
+witcher-3-issue-scan
+witcher-3-log-summary
+witcher-3-change-history
